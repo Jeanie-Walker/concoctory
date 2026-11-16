@@ -77,7 +77,6 @@ h1{
     var(--phial) 60%,
     var(--potion) 80%,
     var(--elixir) 100%);
-    background-size:220% auto;
     background-size: 300% auto;
     -webkit-background-clip:text;
     background-clip:text;
